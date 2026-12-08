@@ -1,4 +1,8 @@
-# Super Maudio World
+# Midio All
+
+This repository brings together the development history of Midio-5, Midio Pixel and Midio Best. The default checkout runs the Midio Best visualizer. Use the [archive guide](archive/midio/README.md) to browse the three stages, find an original commit, or restore a complete historical version.
+
+## Super Maudio World
 
 Super Maudio World is an audio-driven rhythm side-scroller. Play a recording and watch Midio, Broshi, and Midasus perform through a Teton landscape shaped by the song. The browser analyzes the recording, builds the show, and plays the original mix. The cast moves automatically. Beat taps are optional.
 
